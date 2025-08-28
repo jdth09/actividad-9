@@ -1,0 +1,73 @@
+[
+  {
+    "id": 1,
+    "titulo": "Inception",
+    "genero": "Ciencia Ficción",
+    "descripcion": "Un ladrón que roba secretos usando la tecnología de los sueños.",
+    "imagen": "https://m.media-amazon.com/images/I/51s+NnA4blL._AC_.jpg",
+    "detalles": "Dirigida por Christopher Nolan. Protagonista: Leonardo DiCaprio. Año: 2010."
+  },
+  {
+    "id": 2,
+    "titulo": "The Matrix",
+    "genero": "Acción",
+    "descripcion": "Un programador descubre que la realidad en la que vive es una simulación.",
+    "imagen": "https://m.media-amazon.com/images/I/51EG732BV3L.jpg",
+    "detalles": "Dirigida por las hermanas Wachowski. Protagonista: Keanu Reeves. Año: 1999."
+  },
+  {
+    "id": 3,
+    "titulo": "Stranger Things",
+    "genero": "Terror",
+    "descripcion": "Un grupo de niños enfrenta criaturas sobrenaturales en su pueblo.",
+    "imagen": "https://m.media-amazon.com/images/I/81vZ1g+JdJL._AC_SY679_.jpg",
+    "detalles": "Serie creada por los hermanos Duffer. Año: 2016."
+  }
+  
+]
+
+
+
+
+
+
+  {
+    "id": 1,
+    "titulo": "Parasite",
+    "genero": "Drama / Suspenso",
+    "descripcion": "Una familia pobre se infiltra poco a poco en la vida de una familia rica, con consecuencias inesperadas.",
+    "imagen": "https://m.media-amazon.com/images/I/91kFYg4fX3L._AC_SY679_.jpg",
+    "detalles": "Película surcoreana dirigida por Bong Joon-ho. Ganadora del Oscar a Mejor Película. Año: 2019."
+  },
+  {
+    "id": 2,
+    "titulo": "Train to Busan",
+    "genero": "Terror / Acción",
+    "descripcion": "Un brote zombie estalla en Corea del Sur mientras los pasajeros luchan por sobrevivir dentro de un tren.",
+    "imagen": "https://m.media-amazon.com/images/I/71oZ3XyDL1L._AC_SY679_.jpg",
+    "detalles": "Película surcoreana dirigida por Yeon Sang-ho. Protagonizada por Gong Yoo. Año: 2016."
+  },
+  {
+    "id": 3,
+    "titulo": "Squid Game",
+    "genero": "Suspenso / Drama",
+    "descripcion": "Personas endeudadas participan en juegos infantiles mortales para ganar un gran premio en dinero.",
+    "imagen": "https://m.media-amazon.com/images/I/91Aok1w7b9L._AC_SY679_.jpg",
+    "detalles": "Serie surcoreana de Netflix creada por Hwang Dong-hyuk. Año: 2021."
+  },
+  {
+    "id": 4,
+    "titulo": "Your Name",
+    "genero": "Animación / Romance",
+    "descripcion": "Dos adolescentes, un chico en Tokio y una chica en el campo, intercambian misteriosamente sus cuerpos.",
+    "imagen": "https://m.media-amazon.com/images/I/71tZpTZCaFL._AC_SY679_.jpg",
+    "detalles": "Película de animación japonesa dirigida por Makoto Shinkai. Año: 2016."
+  },
+  {
+    "id": 5,
+    "titulo": "Kingdom",
+    "genero": "Acción / Histórico / Terror",
+    "descripcion": "En la Corea medieval, un príncipe investiga una misteriosa plaga que convierte a las personas en muertos vivientes.",
+    "imagen": "https://m.media-amazon.com/images/I/81O+Fq7PzGL._AC_SY679_.jpg",
+    "detalles": "Serie surcoreana de Netflix creada por Kim Eun-hee. Año: 2019."
+  }
